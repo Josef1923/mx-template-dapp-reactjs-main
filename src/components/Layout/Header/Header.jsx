@@ -3,7 +3,6 @@ import MultiversXLogo from '@/assets/multiversx-logo.svg';
 import { environment } from '@/config';
 import { getAccountProvider, useGetIsLoggedIn } from '@/lib';
 import { RouteNamesEnum } from '@/routes/routeNames';
-import { GitHubButton } from './components/GitHubButton';
 import { NotificationsButton } from './components/NotificationsButton';
 
 export const Header = () => {
@@ -29,8 +28,6 @@ export const Header = () => {
             <div className='w-2 h-2 rounded-full bg-green-500' />
             <p className='text-gray-600'>{environment}</p>
           </div>
-
-          <GitHubButton />
 
           {isLoggedIn && (
             <>

@@ -17,8 +17,8 @@ export const Footer = () => {
           href='https://multiversx.com/'
           rel='noopener noreferrer'
         >
-          Made with <HeartIcon className='mx-1 fill-gray-400' /> by the
-          MultiversX team
+          Made with <HeartIcon className='mx-1 fill-red-400' /> by the
+          MultiversX cat
         </a>
       </div>
     </footer>
