@@ -37,8 +37,7 @@ export const App = () => {
                   component={route.component}
                   authenticatedRoute={route.authenticatedRoute}
                 />
-              }
-            >
+              }>
               {route.children?.map((child) => (
                 <Route
                   key={`route-key-${route.path}-${child.path}`}

@@ -33,8 +33,7 @@ const Dashboard = () => {
             key={element.title}
             title={element.title}
             description={element.description}
-            reference={element.reference}
-          >
+            reference={element.reference}>
             <WidgetComponent />
           </Widget>
         );

@@ -18,8 +18,7 @@ export const Button = ({
       onClick={onClick}
       className={className}
       type={type}
-      {...otherProps}
-    >
+      {...otherProps}>
       {children}
     </button>
   );

@@ -13,8 +13,7 @@ export const PageNotFound = () => {
         </p>
         <Link
           to='/'
-          className='inline-block bg-mvx-blue hover:bg-mvx-blue/80 text-white font-semibold py-3 px-6 rounded-lg transition-colors'
-        >
+          className='inline-block bg-mvx-blue hover:bg-mvx-blue/80 text-white font-semibold py-3 px-6 rounded-lg transition-colors'>
           Go Home
         </Link>
       </div>

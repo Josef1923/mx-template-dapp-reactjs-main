@@ -8,8 +8,7 @@ export const Widget = ({ title, description, reference, children }) => {
             href={reference}
             target='_blank'
             rel='noopener noreferrer'
-            className='ml-2 text-blue-600 hover:text-blue-800 text-sm'
-          >
+            className='ml-2 text-blue-600 hover:text-blue-800 text-sm'>
             ℹ️
           </a>
         )}

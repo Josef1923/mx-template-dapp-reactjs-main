@@ -17,8 +17,7 @@ export const Header = () => {
     <header className='flex flex-row align-center justify-between pl-6 pr-6 pt-6'>
       <Link
         className='flex items-center justify-between'
-        to={isLoggedIn ? RouteNamesEnum.dashboard : RouteNamesEnum.home}
-      >
+        to={isLoggedIn ? RouteNamesEnum.dashboard : RouteNamesEnum.home}>
         <img src={MultiversXLogo} alt='MultiversX' className='w-full h-6' />
       </Link>
 
@@ -34,8 +33,7 @@ export const Header = () => {
               <NotificationsButton />
               <button
                 onClick={handleLogout}
-                className='inline-block rounded-lg px-3 py-2 text-center hover:no-underline my-0 text-gray-600 hover:bg-slate-100 mx-0'
-              >
+                className='inline-block rounded-lg px-3 py-2 text-center hover:no-underline my-0 text-gray-600 hover:bg-slate-100 mx-0'>
                 Close
               </button>
             </>
@@ -44,8 +42,7 @@ export const Header = () => {
           {!isLoggedIn && (
             <Link
               to={RouteNamesEnum.unlock}
-              className='inline-block rounded-lg px-3 py-2 text-center hover:no-underline my-0 bg-blue-600 hover:bg-blue-700 text-white'
-            >
+              className='inline-block rounded-lg px-3 py-2 text-center hover:no-underline my-0 bg-blue-600 hover:bg-blue-700 text-white'>
               Connect
             </Link>
           )}
