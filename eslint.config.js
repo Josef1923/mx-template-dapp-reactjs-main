@@ -51,7 +51,12 @@ export default [
       ...importPlugin.configs.recommended.rules,
 
       // Custom rules
-      'import/no-unresolved': ['error', { ignore: ['@multiversx/.*'] }],
+      'import/no-unresolved': [
+        'error',
+        {
+          ignore: ['@multiversx/.*', '\\.svg\\?react$']
+        }
+      ],
       'sort-exports/sort-exports': 'error',
       'sort-imports': [
         'error',
