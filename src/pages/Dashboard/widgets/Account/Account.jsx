@@ -17,8 +17,7 @@ export const Account = () => {
           <Label>Address: </Label>
           <span
             className='font-mono text-gray-900 break-all ml-2'
-            data-testid='accountAddress'
-          >
+            data-testid='accountAddress'>
             {account.address}
           </span>
         </div>

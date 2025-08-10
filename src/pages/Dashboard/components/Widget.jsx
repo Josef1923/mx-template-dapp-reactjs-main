@@ -1,6 +1,6 @@
 export const Widget = ({ title, description, reference, children }) => {
   return (
-    <div className='bg-white rounded-xl p-6 shadow-lg border border-gray-200'>
+    <div className='rounded-xl p-6 shadow-lg border border-gray-200 '>
       <div className='flex items-center mb-4'>
         <h2 className='text-xl font-medium text-gray-900'>{title}</h2>
         {reference && (

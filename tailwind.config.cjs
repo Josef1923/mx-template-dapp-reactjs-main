@@ -24,7 +24,8 @@ module.exports = {
       }
     },
     backgroundImage: {
-      'mvx-white': "url('../multiversx-white.svg')"
+      'mvx-white': "url('../multiversx-white.svg')",
+      cat: "url('/cat.jpg')"
     }
   },
   plugins: []
