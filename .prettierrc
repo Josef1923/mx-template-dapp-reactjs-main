@@ -4,7 +4,7 @@
   "semi": true,
   "tabWidth": 2,
   "bracketSpacing": true,
-  "jsxBracketSameLine": false,
+  "bracketSameLine": true,
   "arrowParens": "always",
   "trailingComma": "none"
 }
